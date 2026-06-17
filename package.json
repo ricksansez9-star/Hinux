@@ -1,0 +1,23 @@
+{
+  "name": "linux-terminal-emulator",
+  "version": "1.0.0",
+  "description": "A Linux terminal emulator built in pure JavaScript",
+  "main": "terminal.js",
+  "bin": {
+    "linux-terminal": "terminal.js"
+  },
+  "scripts": {
+    "start": "node terminal.js"
+  },
+  "keywords": [
+    "linux",
+    "terminal",
+    "emulator",
+    "cli"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
